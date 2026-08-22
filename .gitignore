@@ -1,0 +1,4 @@
+﻿artifacts/
+data/*.csv
+.ipynb_checkpoints/
+anaconda_projects/
